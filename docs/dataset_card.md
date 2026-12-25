@@ -26,7 +26,7 @@ This dataset provides SFT training data for **ReTerm**, a self-improving termina
   <img src="assets/recovery_pipeline-white.png" alt="ReTerm-10K construction: collect failed states, generate teacher recoveries, and filter the continuations" width="80%">
 </div>
 
-Task verification, format, task-constraint, and efficiency filtering yield **9,712 recovery trajectories**. These demonstrations include inspecting failed execution states, repairing existing implementations, and verifying task outcomes, teaching the agent to build on useful progress and resolve the problems that prevented completion.
+Task verification, format, task-constraint, and efficiency filtering yield **9,712 recovery trajectories**. A subset of low-quality trajectories has also been removed from this release. These demonstrations include inspecting failed execution states, repairing existing implementations, and verifying task outcomes, teaching the agent to build on useful progress and resolve the problems that prevented completion.
 
 ## Dataset Files
 
